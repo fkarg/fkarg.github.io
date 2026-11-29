@@ -4,7 +4,7 @@ date: 2026-11-29
 tags: [thoughts, electricity, regulation]
 ---
 
-In the same discussion as in [[fusion_thougths]], another discussion part was about energy regulation in Germany in particular.
+In the same discussion as in [[fusion_thoughts]], another discussion part was about energy regulation in Germany in particular.
 
 I believe that there's a few parts to it, but fundamentally, the [current regulation is broken](https://www.pv-magazine.de/2025/05/28/eigenverbrauch-ein-steuersparmodell/). Distribution itself is core infrastructure and probably shouldn't be privatized, it will probably work best being state-managed and not be constrained by NIMBYs. A few ct/KWh for distribution is worth that. Companies are free to compete on buildout and maintenance, but the responsibility is with the state here.
 
