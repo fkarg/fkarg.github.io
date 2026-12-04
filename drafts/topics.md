@@ -153,6 +153,14 @@ I have a few things in mind I want to write about, including but not limited to:
 
 - LLM Censoring is stupid. Information should be free.
 
+- formal verification and the changed tradeoffs with AI
+- choosing which programming language to use for a project and how the calculation has changed
+- requirements engineering 101, question requirements, why is this a requirement, is it possible to slightly change that, because the border between impossible and almost trivial is almost next to each other
+- what does software even care about? what are you building, why, and who for? those are the core questions, software is just your toolkit
+- often you only care about / have constraints in a couple axes, and don't really care about others - nowadays, these are the (only) ones you should focus your attention on
+- attention-constrained development via ai - only the hard parts remain
+- you don't need to be able to do all parts AI can, but you should at least be able to evaluate them, and keep perspective of the bigger picture
+- series of posts on engineering of Einsteinbot
 
 ## Drafts
 
