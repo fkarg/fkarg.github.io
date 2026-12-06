@@ -2,9 +2,10 @@
 layout: page
 title: Freelancing
 subtitle: Backend engineering and production AI systems
-permalink: /home/freelancing
+permalink: /home/freelancing/index
 aliases:
   - freelance
+  - freelance/index
 description: Freelance backend engineering, GenAI and retrieval systems, integrations, and cloud delivery.
 ---
 

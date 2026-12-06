@@ -210,6 +210,7 @@ export async function parseMarkdown(ctx: BuildCtx, fps: FilePath[]): Promise<Pro
       buildId: ctx.buildId,
       argv: ctx.argv,
       allSlugs: ctx.allSlugs,
+      permalinks: ctx.permalinks,
       allFiles: ctx.allFiles,
       incremental: ctx.incremental,
       virtualPages: [],
