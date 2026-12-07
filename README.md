@@ -29,3 +29,8 @@ Use Markdown with frontmatter. Quartz supports Obsidian-style wikilinks and call
 ## Publishing
 
 GitHub Actions builds pull requests and deploys the `master` branch to GitHub Pages. The Pages publishing source must be set to **GitHub Actions** in repository settings. The custom domain itself remains configured in Pages settings; `CNAME` supplies Quartz's canonical host and is copied into the build artifact.
+
+The separate container workflow builds the ARM64 image that serves the
+[Quartz mirror](https://blog.fkarg.de/). The VPS follows the successful
+default-branch build in GHCR. GitHub Pages continues to serve the canonical
+site.
