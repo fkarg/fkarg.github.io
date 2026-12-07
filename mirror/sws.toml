@@ -1,0 +1,12 @@
+[general]
+port = 8080
+root = "/public"
+compression-static = true
+compression = false
+health = true
+
+# Quartz serves documents and assets at stable URLs across builds.
+[advanced]
+[[advanced.headers]]
+source = "**"
+headers.Cache-Control = "no-cache"
